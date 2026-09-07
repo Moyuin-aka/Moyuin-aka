@@ -49,7 +49,4 @@
 [![Vim](https://img.shields.io/badge/Vim-1a1433?style=flat&logo=vim&logoColor=a78bfa)](https://www.vim.org/)
 
 <br>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Moyuin-aka&bg_color=00000000&color=9ca3af&line=a78bfa&point=c4b5fd&area_color=a78bfa&area=true&hide_border=true&custom_title=%20" />
-
 </div>
