@@ -50,3 +50,8 @@
 
 <br>
 </div>
+
+<p align="center">
+  <img src="./profile/languages.svg" width="380" alt="Languages" />
+</p>
+
