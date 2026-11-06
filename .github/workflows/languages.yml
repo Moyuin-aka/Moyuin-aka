@@ -1,0 +1,32 @@
+
+name: Update Languages
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: "username=Moyuin-aka&layout=compact&langs_count=8&hide_title=true&hide_border=true&bg_color=00000000&text_color=B799FF&hide=Makefile,PLpgSQL,Verilog"
+          path: profile/languages.svg
+          token: ${{ secrets.PROFILE_STATS_PAT }}
+          fail_on_error: true
+
+      - name: Commit SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/languages.svg
+          git diff --cached --quiet || (git commit -m "Update languages" && git push)
