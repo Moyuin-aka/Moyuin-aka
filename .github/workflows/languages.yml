@@ -92,9 +92,46 @@ jobs:
           print(f"Recolored {len(bars)} languages")
           PY
       
-      - name: Commit SVG
+     
+      - name: Refresh README image cache
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import re
+
+          svg = Path("profile/languages.svg")
+          readme = Path("README.md")
+
+          digest = hashlib.sha256(svg.read_bytes()).hexdigest()[:12]
+          original = readme.read_text(encoding="utf-8")
+
+          pattern = r'(src="\./profile/languages\.svg)(?:\?v=[^"]*)?(")'
+          updated, count = re.subn(
+              pattern,
+              lambda m: f"{m.group(1)}?v={digest}{m.group(2)}",
+              original,
+          )
+
+          if count != 1:
+              raise RuntimeError(
+                  f"Expected one SVG reference, found {count}"
+              )
+
+          if updated != original:
+              readme.write_text(updated, encoding="utf-8")
+              print(f"Cache version updated: {digest}")
+          else:
+              print("README already up to date")
+          PY
+
+      - name: Commit language statistics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/languages.svg
-          git diff --cached --quiet || (git commit -m "Update languages" && git push)
+          git add profile/languages.svg README.md
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update language statistics"
+            git push
+          fi
