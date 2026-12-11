@@ -46,7 +46,7 @@
 [![Linux](https://img.shields.io/badge/Linux-1a1433?style=flat&logo=linux&logoColor=a78bfa)](https://www.kernel.org/)
 [![Tailscale](https://img.shields.io/badge/Tailscale-1a1433?style=flat&logo=tailscale&logoColor=a78bfa)](https://tailscale.com/)
 [![Docker](https://img.shields.io/badge/Docker-1a1433?style=flat&logo=docker&logoColor=a78bfa)](https://www.docker.com/)
-[![Kubernetes](https://img.shields.io/badge/K3s-1a1433?style=flat&logo=kubernetes&logoColor=a78bfa)](https://k3s.io/)
+[![Kubernetes](https://img.shields.io/badge/K8s-1a1433?style=flat&logo=kubernetes&logoColor=a78bfa)](https://kubernetes.io/)
 [![Caddy](https://img.shields.io/badge/Caddy-1a1433?style=flat&logo=caddy&logoColor=a78bfa)](https://caddyserver.com/)
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-1a1433?style=flat&logo=cloudflare&logoColor=a78bfa)](https://www.cloudflare.com/)
 
