@@ -13,9 +13,10 @@
 
 [![Hunan University](https://img.shields.io/badge/Hunan%20University-1a1433?style=flat&logo=googlescholar&logoColor=a78bfa)](https://en.wikipedia.org/wiki/Hunan_University)
 [![Information Security](https://img.shields.io/badge/Information%20Security-1a1433?style=flat&logo=letsencrypt&logoColor=a78bfa)](https://en.wikipedia.org/wiki/Information_security)
-[![AI App Engineer](https://img.shields.io/badge/AI%20App%20Engineer-1a1433?style=flat&logo=huggingface&logoColor=a78bfa)](https://huggingface.co/)
+[![Full-Stack & AgentOps](https://img.shields.io/badge/Full--Stack%20%26%20AgentOps-1a1433?style=flat&logo=gnubash&logoColor=a78bfa)](https://github.com/Moyuin-aka)
 
-<br>
+<sub>Currently working on <b>AgentOps & Full-Stack</b> at <a href="https://github.com/Tencent"><b>@Tencent</b></a></sub>
+<br><br>
 
 #### Tech Stack
 
@@ -23,30 +24,31 @@
 <br>
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-1a1433?style=flat&logo=typescript&logoColor=a78bfa)](https://www.typescriptlang.org/)
+[![Go](https://img.shields.io/badge/Go-1a1433?style=flat&logo=go&logoColor=a78bfa)](https://go.dev/)
 [![Rust](https://img.shields.io/badge/Rust-1a1433?style=flat&logo=rust&logoColor=a78bfa)](https://www.rust-lang.org/)
-[![Python](https://img.shields.io/badge/Python-1a1433?style=flat&logo=python&logoColor=a78bfa)](https://www.python.org/)
 [![Swift](https://img.shields.io/badge/Swift-1a1433?style=flat&logo=swift&logoColor=a78bfa)](https://swift.org/)
+[![Python](https://img.shields.io/badge/Python-1a1433?style=flat&logo=python&logoColor=a78bfa)](https://www.python.org/)
 [![C++](https://img.shields.io/badge/C++-1a1433?style=flat&logo=cplusplus&logoColor=a78bfa)](https://isocpp.org/)
 
 <sub>FRAMEWORKS</sub>
 <br>
 
-[![Astro](https://img.shields.io/badge/Astro-1a1433?style=flat&logo=astro&logoColor=a78bfa)](https://astro.build/)
 [![Next.js](https://img.shields.io/badge/Next.js-1a1433?style=flat&logo=nextdotjs&logoColor=a78bfa)](https://nextjs.org/)
+[![Astro](https://img.shields.io/badge/Astro-1a1433?style=flat&logo=astro&logoColor=a78bfa)](https://astro.build/)
+[![Hono](https://img.shields.io/badge/Hono-1a1433?style=flat&logo=hono&logoColor=a78bfa)](https://hono.dev/)
 [![Tauri](https://img.shields.io/badge/Tauri-1a1433?style=flat&logo=tauri&logoColor=a78bfa)](https://tauri.app/)
 [![Tailwind](https://img.shields.io/badge/Tailwind-1a1433?style=flat&logo=tailwindcss&logoColor=a78bfa)](https://tailwindcss.com/)
-[![Docker](https://img.shields.io/badge/Docker-1a1433?style=flat&logo=docker&logoColor=a78bfa)](https://www.docker.com/)
-[![Caddy](https://img.shields.io/badge/Caddy-1a1433?style=flat&logo=caddy&logoColor=a78bfa)](https://caddyserver.com/)
+[![Supabase](https://img.shields.io/badge/Supabase-1a1433?style=flat&logo=supabase&logoColor=a78bfa)](https://supabase.com/)
 
-<sub>TOOLS</sub>
+<sub>INFRA & TOOLS</sub>
 <br>
 
+[![Linux](https://img.shields.io/badge/Linux-1a1433?style=flat&logo=linux&logoColor=a78bfa)](https://www.kernel.org/)
+[![Tailscale](https://img.shields.io/badge/Tailscale-1a1433?style=flat&logo=tailscale&logoColor=a78bfa)](https://tailscale.com/)
+[![Docker](https://img.shields.io/badge/Docker-1a1433?style=flat&logo=docker&logoColor=a78bfa)](https://www.docker.com/)
+[![Kubernetes](https://img.shields.io/badge/K3s-1a1433?style=flat&logo=kubernetes&logoColor=a78bfa)](https://k3s.io/)
+[![Caddy](https://img.shields.io/badge/Caddy-1a1433?style=flat&logo=caddy&logoColor=a78bfa)](https://caddyserver.com/)
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-1a1433?style=flat&logo=cloudflare&logoColor=a78bfa)](https://www.cloudflare.com/)
-[![Supabase](https://img.shields.io/badge/Supabase-1a1433?style=flat&logo=supabase&logoColor=a78bfa)](https://supabase.com/)
-[![Vercel](https://img.shields.io/badge/Vercel-1a1433?style=flat&logo=vercel&logoColor=a78bfa)](https://vercel.com/)
-[![LaTeX](https://img.shields.io/badge/LaTeX-1a1433?style=flat&logo=latex&logoColor=a78bfa)](https://www.latex-project.org/)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-1a1433?style=flat&logo=anthropic&logoColor=a78bfa)](https://docs.anthropic.com/en/docs/claude-code)
-[![Vim](https://img.shields.io/badge/Vim-1a1433?style=flat&logo=vim&logoColor=a78bfa)](https://www.vim.org/)
 
 <br>
 </div>
@@ -54,4 +56,3 @@
 <p align="center">
   <img src="./profile/languages.svg?v=ede1eb6b0994" width="380" alt="Languages" />
 </p>
-
