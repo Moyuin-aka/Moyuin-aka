@@ -1,161 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="135" viewBox="0 0 300 135" fill="none" role="img" aria-labelledby="descId">
-        <title id="titleId" />
-        <desc id="descId" />
-        <style>
-          .header {
-            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #2f80ed;
-            animation: fadeInAnimation 0.8s ease-in-out forwards;
-          }
-          @supports(-moz-appearance: auto) {
-            /* Selector detects Firefox */
-            .header { font-size: 15.5px; }
-          }
-          
-    @keyframes slideInAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: calc(100%-100px);
-      }
-    }
-    @keyframes growWidthAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: 100%;
-      }
-    }
-    .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #B799FF;
-    }
-    @supports(-moz-appearance: auto) {
-      /* Selector detects Firefox */
-      .stat { font-size:12px; }
-    }
-    .bold { font-weight: 700 }
+<svg width="300" height="131" viewBox="0 0 300 131" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Languages">
+  <style>
     .lang-name {
-      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
+      font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif;
       fill: #B799FF;
     }
-    .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
-    }
-    #rect-mask rect{
-      animation: slideInAnimation 1s ease-in-out forwards;
-    }
-    .lang-progress{
-      animation: growWidthAnimation 0.6s ease-in-out forwards;
-    }
-    .progress-background { fill: #ddd; }
-    
-          
-
-          
-      /* Animations */
-      @keyframes scaleInAnimation {
-        from {
-          transform: translate(-5px, 5px) scale(0);
-        }
-        to {
-          transform: translate(-5px, 5px) scale(1);
-        }
-      }
-      @keyframes fadeInAnimation {
-        from {
-          opacity: 0;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-    
-          
-        </style>
-
-        
-        <defs>
-          
-          
-        </defs>
-        
-
-        <rect data-testid="card-bg" class="card-bg" x="0.5" y="0.5" rx="4.5" height="99%" stroke="#e4e2e2" width="299" fill="#00000000" stroke-opacity="0" />
-
-        
-
-        <g data-testid="main-card-body" transform="translate(0, 25)">
-          
-    <svg data-testid="lang-items" x="25">
-      
-  
+  </style>
+  <rect x="0.5" y="0.5" rx="4.5" height="99%" width="299" fill="#00000000" stroke-opacity="0" />
+  <g transform="translate(0, 20)">
+    <svg x="25">
       <mask id="rect-mask">
-          <rect x="0" y="0" width="250" height="8" fill="white" rx="5" />
-        </mask>
-        
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="88.5" height="8" fill="#7C3AED" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="88.5" y="0" width="72.77" height="8" fill="#854EF2" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="161.26999999999998" y="0" width="32.32" height="8" fill="#9165F7" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="193.58999999999997" y="0" width="28.34" height="8" fill="#A182F9" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="221.92999999999998" y="0" width="17.6" height="8" fill="#B39CFB" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="239.52999999999997" y="0" width="10.46" height="8" fill="#C4B5FD" />
-      
-      
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#7C3AED" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        TypeScript 35.40%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#854EF2" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        JavaScript 29.11%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#9165F7" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Astro 12.93%
-      </text>
-    </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#A182F9" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Python 11.34%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#B39CFB" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        C++ 7.04%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#C4B5FD" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Rust 4.19%
-      </text>
-    </g>
-  </g></g>
-    </g>
-  
-    </svg>
-  
+        <rect x="0" y="0" width="250" height="8" fill="white" rx="5" />
+      </mask>
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0.00" y="0" width="110.80" height="8" fill="#7C3AED" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="110.30" y="0" width="61.80" height="8" fill="#854EF2" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="171.60" y="0" width="49.90" height="8" fill="#9165F7" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="221.00" y="0" width="22.00" height="8" fill="#A182F9" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="242.50" y="0" width="4.43" height="8" fill="#B39CFB" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="246.43" y="0" width="4.10" height="8" fill="#C4B5FD" />
+      <g transform="translate(0, 25)">
+        <g transform="translate(0, 0)">
+          <circle cx="5" cy="6" r="5" fill="#7C3AED" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 44.12%</text>
         </g>
-      </svg>
+        <g transform="translate(0, 25)">
+          <circle cx="5" cy="6" r="5" fill="#854EF2" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Swift 24.52%</text>
+        </g>
+        <g transform="translate(0, 50)">
+          <circle cx="5" cy="6" r="5" fill="#9165F7" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Astro 19.76%</text>
+        </g>
+        <g transform="translate(150, 0)">
+          <circle cx="5" cy="6" r="5" fill="#A182F9" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Python 8.60%</text>
+        </g>
+        <g transform="translate(150, 25)">
+          <circle cx="5" cy="6" r="5" fill="#B39CFB" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Rust 1.57%</text>
+        </g>
+        <g transform="translate(150, 50)">
+          <circle cx="5" cy="6" r="5" fill="#C4B5FD" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Go 1.44%</text>
+        </g>
+      </g>
+    </svg>
+  </g>
+</svg>

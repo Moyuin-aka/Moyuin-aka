@@ -1,4 +1,3 @@
-
 name: Update Languages
 
 on:
@@ -15,84 +14,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate languages
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: "username=Moyuin-aka&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_title=true&hide_border=true&bg_color=00000000&text_color=B799FF&hide=Makefile,PLpgSQL,Verilog,HTML,CSS,Stylus,SCSS,Less,PHP,Shell,Dockerfile,Batchfile"
-          path: profile/languages.svg
-          token: ${{ secrets.PROFILE_STATS_PAT }}
-          fail_on_error: true
-      
-      - name: Apply automatic purple gradient
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          from xml.etree import ElementTree as ET
-      
-          path = Path("profile/languages.svg")
-      
-          # 自动生成的紫色梯度
-          stops = [
-              "#7C3AED",
-              "#8B5CF6",
-              "#A78BFA",
-              "#C4B5FD",
-          ]
-      
-          def mix(a, b, ratio):
-              a = [int(a[i:i+2], 16) for i in (1, 3, 5)]
-              b = [int(b[i:i+2], 16) for i in (1, 3, 5)]
-              values = [
-                  round(x + (y - x) * ratio)
-                  for x, y in zip(a, b)
-              ]
-              return "#" + "".join(f"{v:02X}" for v in values)
-      
-          def gradient(index, total):
-              t = index / max(total - 1, 1)
-              position = t * (len(stops) - 1)
-              left = min(int(position), len(stops) - 2)
-              return mix(
-                  stops[left],
-                  stops[left + 1],
-                  position - left,
-              )
-      
-          # 解析实际生成的 SVG
-          ET.register_namespace(
-              "", "http://www.w3.org/2000/svg"
-          )
-          tree = ET.parse(path)
-          root = tree.getroot()
-      
-          bars = root.findall(
-              ".//*[@data-testid='lang-progress']"
-          )
-      
-          dots = [
-              e for e in root.iter()
-              if e.tag.rsplit("}", 1)[-1] == "circle"
-              and e.get("fill")
-          ]
-      
-          if not bars or len(bars) != len(dots):
-              raise ValueError(
-                  f"SVG structure mismatch: "
-                  f"{len(bars)} bars, {len(dots)} dots"
-              )
-      
-          # 按排名自动为每个语言分配颜色
-          for index, (bar, dot) in enumerate(zip(bars, dots)):
-              color = gradient(index, len(bars))
-              bar.set("fill", color)
-              dot.set("fill", color)
-      
-          tree.write(path, encoding="unicode")
-          print(f"Recolored {len(bars)} languages")
-          PY
-      
-     
+      - name: Generate languages from authored commits (incl. forks)
+        env:
+          GH_USERNAME: Moyuin-aka
+          PROFILE_STATS_PAT: ${{ secrets.PROFILE_STATS_PAT }}
+          LANG_LOOKBACK_DAYS: "365"
+          LANG_TOP_N: "6"
+          LANG_HIDE: "JavaScript"
+        run: python3 scripts/generate_languages.py
+
       - name: Refresh README image cache
         run: |
           python3 - <<'PY'
