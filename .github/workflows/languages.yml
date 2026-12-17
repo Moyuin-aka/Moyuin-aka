@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: "username=Moyuin-aka&layout=compact&langs_count=8&hide_title=true&hide_border=true&bg_color=00000000&text_color=B799FF&hide=Makefile,PLpgSQL,Verilog"
+          options: "username=Moyuin-aka&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_title=true&hide_border=true&bg_color=00000000&text_color=B799FF&hide=Makefile,PLpgSQL,Verilog,HTML,CSS,Stylus,SCSS,Less,PHP,Shell,Dockerfile,Batchfile"
           path: profile/languages.svg
           token: ${{ secrets.PROFILE_STATS_PAT }}
           fail_on_error: true
