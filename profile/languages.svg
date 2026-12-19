@@ -11,36 +11,36 @@
       <mask id="rect-mask">
         <rect x="0" y="0" width="250" height="8" fill="white" rx="5" />
       </mask>
-      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0.00" y="0" width="110.81" height="8" fill="#7C3AED" />
-      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="110.31" y="0" width="61.79" height="8" fill="#854EF2" />
-      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="171.60" y="0" width="49.90" height="8" fill="#9165F7" />
-      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="221.00" y="0" width="21.99" height="8" fill="#A182F9" />
-      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="242.49" y="0" width="4.42" height="8" fill="#B39CFB" />
-      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="246.41" y="0" width="4.09" height="8" fill="#C4B5FD" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0.00" y="0" width="111.44" height="8" fill="#7C3AED" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="110.94" y="0" width="62.14" height="8" fill="#854EF2" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="172.58" y="0" width="50.18" height="8" fill="#9165F7" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="222.26" y="0" width="22.11" height="8" fill="#A182F9" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="243.88" y="0" width="4.11" height="8" fill="#B39CFB" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="247.49" y="0" width="3.01" height="8" fill="#C4B5FD" />
       <g transform="translate(0, 25)">
         <g transform="translate(0, 0)">
           <circle cx="5" cy="6" r="5" fill="#7C3AED" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 44.12%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 44.38%</text>
         </g>
         <g transform="translate(0, 25)">
           <circle cx="5" cy="6" r="5" fill="#854EF2" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">Swift 24.52%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Swift 24.66%</text>
         </g>
         <g transform="translate(0, 50)">
           <circle cx="5" cy="6" r="5" fill="#9165F7" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">Astro 19.76%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Astro 19.87%</text>
         </g>
         <g transform="translate(150, 0)">
           <circle cx="5" cy="6" r="5" fill="#A182F9" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">Python 8.60%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Python 8.65%</text>
         </g>
         <g transform="translate(150, 25)">
           <circle cx="5" cy="6" r="5" fill="#B39CFB" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">Rust 1.57%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Go 1.44%</text>
         </g>
         <g transform="translate(150, 50)">
           <circle cx="5" cy="6" r="5" fill="#C4B5FD" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">Go 1.44%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Rust 1.00%</text>
         </g>
       </g>
     </svg>
