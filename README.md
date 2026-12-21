@@ -54,5 +54,5 @@
 </div>
 
 <p align="center">
-  <img src="./profile/languages.svg?v=465866b7227f" width="380" alt="Languages" />
+  <img src="./profile/languages.svg?v=b81359069e66" width="380" alt="Languages" />
 </p>
